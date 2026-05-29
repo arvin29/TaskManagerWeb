@@ -1,0 +1,109 @@
+.container-register {
+  width: min(92vw, 520px);
+  margin: 64px auto;
+  background: #ffffff;
+  padding: 30px;
+  border: 1px solid #dfe7e4;
+  border-radius: 8px;
+  box-shadow: 0 18px 45px rgba(31, 41, 51, 0.12);
+}
+
+h1 {
+  text-align: center;
+  color: #102a43;
+  margin: 8px 0 26px;
+}
+
+.input-credentials-register{
+    display: flex;
+    margin-bottom: 14px;
+    align-items: center;
+    gap: 10px;   
+    justify-content: center;
+}
+
+.input-credentials-register span{
+    width: 150px;
+    color: #334e68;
+    font-weight: 700;
+}
+
+.register-input{
+    width: 100%;
+    max-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.register-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.register-btn-container {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 20px;
+}
+
+.register-btn {
+    padding: 11px 24px;
+    font-weight: bold;
+    font-size: medium;
+    color: white;
+    background-color: #2563eb;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.register-btn:hover {
+    filter: brightness(0.97);
+    transform: translateY(-1px);
+}
+
+.register-success-txt{
+    display: flex;
+    justify-content: center;
+}
+
+.register-failed-btn{
+    display: flex;
+    justify-content: center;
+}
+
+.login-link{
+    display:flex;
+    justify-content: center;
+    color: #168a5f;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.loading-text{
+  display: flex;
+  justify-content: center;
+  min-height: 28px;
+}
+
+@media (max-width: 520px) {
+  .container-register {
+    margin: 28px auto;
+    padding: 22px;
+  }
+
+  .input-credentials-register {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .input-credentials-register span,
+  .register-input {
+    width: 100%;
+    max-width: none;
+  }
+}
